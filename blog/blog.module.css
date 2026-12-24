@@ -1,0 +1,63 @@
+.page {
+  max-width: 44rem;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.page h1, .page h2, .page h3 {
+  line-height: 1.2;
+}
+
+.byline {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.page figure {
+  margin: 1em 0;
+}
+
+.page img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.byline img {
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.page figcaption {
+  font-style: italic;
+}
+
+.page blockquote {
+  margin-left: 0;
+  padding-left: 1rem;
+  border-left: 3px solid #aaa;
+}
+
+.page pre, .page table {
+  display: block;
+  overflow-x: auto;
+}
+
+.page pre {
+  white-space: pre-wrap;
+  background: #f5f5f5;
+  padding: 1em;
+}
+
+.page table {
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+
+.page th, .page td {
+  padding: 0.35em 0.6em;
+  border: 1px solid #aaa;
+  text-align: left;
+}
